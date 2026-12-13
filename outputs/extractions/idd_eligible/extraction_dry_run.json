@@ -1,0 +1,28 @@
+{
+  "source_id": "idd_segmentation",
+  "archive": "idd-segmentation.tar.gz",
+  "presence_basis": [
+    "eligible_polygon"
+  ],
+  "verification_status_counts": {
+    "unverified": 6334
+  },
+  "selected_unique_samples": 6334,
+  "image_files": 6334,
+  "annotation_files": 6334,
+  "image_uncompressed_bytes": 13408719841,
+  "annotation_uncompressed_bytes": 1904046578,
+  "selected_uncompressed_bytes": 15312766419,
+  "selected_uncompressed_mib": 14603.392,
+  "available_bytes": 34804137984,
+  "available_gib": 32.414,
+  "estimated_remaining_bytes": 19491371565,
+  "estimated_remaining_gib": 18.153,
+  "sufficient": true,
+  "missing_members": [],
+  "unsafe_members": [],
+  "collisions": [],
+  "resumable_existing": 0,
+  "dry_run": true,
+  "note": "No files were written. Extraction requires explicit --execute and sufficient capacity."
+}

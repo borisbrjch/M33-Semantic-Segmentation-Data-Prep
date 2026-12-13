@@ -1,0 +1,89 @@
+{
+  "source_id": "idd_segmentation",
+  "profiling_mode": "polygon_annotation",
+  "presence_basis": "eligible_polygon",
+  "presence_basis_option": "eligible",
+  "presence_column": "{class}_present",
+  "split": "train",
+  "classes": [
+    "traffic_light",
+    "rider",
+    "motorcycle",
+    "bicycle"
+  ],
+  "match": "any",
+  "seed": 17,
+  "per_class_limit": null,
+  "total_limit": null,
+  "eligible_rows_before_sampling": 6334,
+  "selected_unique_samples": 6334,
+  "per_class_selected": {
+    "traffic_light": 475,
+    "rider": 6012,
+    "motorcycle": 6189,
+    "bicycle": 639
+  },
+  "cooccurrence_selected": {
+    "traffic_light": {
+      "traffic_light": 475,
+      "rider": 460,
+      "motorcycle": 457,
+      "bicycle": 49
+    },
+    "rider": {
+      "traffic_light": 460,
+      "rider": 6012,
+      "motorcycle": 5888,
+      "bicycle": 596
+    },
+    "motorcycle": {
+      "traffic_light": 457,
+      "rider": 5888,
+      "motorcycle": 6189,
+      "bicycle": 598
+    },
+    "bicycle": {
+      "traffic_light": 49,
+      "rider": 596,
+      "motorcycle": 598,
+      "bicycle": 639
+    }
+  },
+  "matched_class_count_histogram": {
+    "1": 371,
+    "2": 4994,
+    "3": 920,
+    "4": 49
+  },
+  "selection_note": "Polygon presence basis 'eligible' (eligible_polygon); candidates are unreviewed and not QC-approved.",
+  "verification_status_counts": {
+    "unverified": 6334
+  },
+  "polygon_sums_selected": {
+    "traffic_light": {
+      "polygons": 1084,
+      "verified": 0,
+      "unverified": 1084,
+      "verified_unknown": 0
+    },
+    "rider": {
+      "polygons": 28001,
+      "verified": 0,
+      "unverified": 28001,
+      "verified_unknown": 0
+    },
+    "motorcycle": {
+      "polygons": 31994,
+      "verified": 0,
+      "unverified": 31994,
+      "verified_unknown": 0
+    },
+    "bicycle": {
+      "polygons": 765,
+      "verified": 0,
+      "unverified": 765,
+      "verified_unknown": 0
+    }
+  },
+  "verified_semantics": "The meaning of the IDD polygon `verified` field is not confirmed by official documentation. It is reported as evidence only; it is not a QC signal and does not approve any sample."
+}

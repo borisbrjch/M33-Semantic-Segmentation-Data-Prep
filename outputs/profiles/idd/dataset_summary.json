@@ -1,0 +1,237 @@
+{
+  "source_id": "idd_segmentation",
+  "profiling_mode": "polygon_annotation",
+  "presence_basis": "eligible_polygon",
+  "presence_definition": "class present = at least one object with the exact source label that is not deleted, not draw=false, and has a structurally valid polygon. This does not guarantee visible pixels after rasterization or overlap resolution.",
+  "geometric_area_note": "geom_area_pre_overlap = sum of shoelace polygon areas in source pixel coordinates, before overlap resolution and rasterization. It is NOT visible pixel area.",
+  "pixel_metrics": null,
+  "pixel_metrics_reason": "not computed: polygon rasterization / overlap policy is unresolved (D-008)",
+  "config": "configs/sources/idd_segmentation.yaml",
+  "config_hash": "7e31f033484a8414",
+  "archive": "idd-segmentation.tar.gz",
+  "target_source_labels": {
+    "traffic_light": "traffic light",
+    "rider": "rider",
+    "motorcycle": "motorcycle",
+    "bicycle": "bicycle"
+  },
+  "splits_profiled": [
+    "train"
+  ],
+  "exclusions": {
+    "deleted": "deleted truthy",
+    "not_drawable": "draw=false"
+  },
+  "complete": true,
+  "splits": {
+    "train": {
+      "images": 6993,
+      "annotations": 6993,
+      "stem_paired": 6993,
+      "valid_pairs_profiled": 6993,
+      "missing_image": 0,
+      "missing_annotation": 0,
+      "invalid_pairs_fatal": 0,
+      "pending": 0
+    }
+  },
+  "overall": {
+    "valid_pairs_profiled": 6993,
+    "images_with_class": {
+      "traffic_light": 475,
+      "rider": 6012,
+      "motorcycle": 6189,
+      "bicycle": 639
+    },
+    "images_with_class_verified_only": {
+      "traffic_light": 0,
+      "rider": 0,
+      "motorcycle": 0,
+      "bicycle": 0
+    },
+    "images_with_any_target": 6334,
+    "images_with_no_target": 659,
+    "n_targets_histogram": {
+      "0": 659,
+      "1": 371,
+      "2": 4994,
+      "3": 920,
+      "4": 49
+    },
+    "cooccurrence": {
+      "traffic_light": {
+        "traffic_light": 475,
+        "rider": 460,
+        "motorcycle": 457,
+        "bicycle": 49
+      },
+      "rider": {
+        "traffic_light": 460,
+        "rider": 6012,
+        "motorcycle": 5888,
+        "bicycle": 596
+      },
+      "motorcycle": {
+        "traffic_light": 457,
+        "rider": 5888,
+        "motorcycle": 6189,
+        "bicycle": 598
+      },
+      "bicycle": {
+        "traffic_light": 49,
+        "rider": 596,
+        "motorcycle": 598,
+        "bicycle": 639
+      }
+    },
+    "polygon_counts": {
+      "traffic_light": {
+        "polygons": 1084,
+        "verified": 0,
+        "unverified": 1084,
+        "verified_unknown": 0,
+        "deleted": 0,
+        "not_drawable": 0,
+        "invalid": 1
+      },
+      "rider": {
+        "polygons": 28001,
+        "verified": 0,
+        "unverified": 28001,
+        "verified_unknown": 0,
+        "deleted": 0,
+        "not_drawable": 0,
+        "invalid": 0
+      },
+      "motorcycle": {
+        "polygons": 31994,
+        "verified": 0,
+        "unverified": 31994,
+        "verified_unknown": 0,
+        "deleted": 0,
+        "not_drawable": 0,
+        "invalid": 0
+      },
+      "bicycle": {
+        "polygons": 765,
+        "verified": 0,
+        "unverified": 765,
+        "verified_unknown": 0,
+        "deleted": 0,
+        "not_drawable": 0,
+        "invalid": 0
+      }
+    },
+    "polygons_per_image_where_present": {
+      "traffic_light": {
+        "p10": 1.0,
+        "p50": 2.0,
+        "p90": 4.0,
+        "min": 1,
+        "max": 10,
+        "n": 475
+      },
+      "rider": {
+        "p10": 1.0,
+        "p50": 4.0,
+        "p90": 9.0,
+        "min": 1,
+        "max": 39,
+        "n": 6012
+      },
+      "motorcycle": {
+        "p10": 1.0,
+        "p50": 4.0,
+        "p90": 11.0,
+        "min": 1,
+        "max": 38,
+        "n": 6189
+      },
+      "bicycle": {
+        "p10": 1.0,
+        "p50": 1.0,
+        "p90": 2.0,
+        "min": 1,
+        "max": 5,
+        "n": 639
+      }
+    },
+    "geom_area_pre_overlap_per_image_where_present": {
+      "traffic_light": {
+        "p10": 144.052,
+        "p50": 1062.43,
+        "p90": 5204.0260000000035,
+        "min": 20.97,
+        "max": 63257.65,
+        "n": 475
+      },
+      "rider": {
+        "p10": 293.651,
+        "p50": 5050.27,
+        "p90": 45051.592,
+        "min": 7.99,
+        "max": 425042.66,
+        "n": 6012
+      },
+      "motorcycle": {
+        "p10": 488.72999999999996,
+        "p50": 10816.57,
+        "p90": 77926.93,
+        "min": 6.66,
+        "max": 661326.9,
+        "n": 6189
+      },
+      "bicycle": {
+        "p10": 192.804,
+        "p50": 1807.75,
+        "p90": 16508.932000000008,
+        "min": 19.3,
+        "max": 92996.18,
+        "n": 639
+      }
+    },
+    "error_counts": {
+      "object_invalid:polygon_too_few_points": 1
+    },
+    "label_counts_non_deleted": {
+      "obs-str-bar-fallback": 133125,
+      "vegetation": 111292,
+      "pole": 71113,
+      "billboard": 45067,
+      "car": 34636,
+      "building": 32211,
+      "motorcycle": 31994,
+      "rider": 28001,
+      "person": 23283,
+      "wall": 13690,
+      "drivable fallback": 13200,
+      "vehicle fallback": 11619,
+      "autorickshaw": 9105,
+      "non-drivable fallback": 7867,
+      "truck": 7507,
+      "sky": 7079,
+      "road": 7073,
+      "curb": 6678,
+      "sidewalk": 5424,
+      "bus": 5220,
+      "traffic sign": 5142,
+      "fence": 4148,
+      "traffic light": 1085,
+      "guard rail": 992,
+      "bridge": 883,
+      "fallback background": 823,
+      "bicycle": 765,
+      "polegroup": 755,
+      "animal": 604,
+      "caravan": 156,
+      "out of roi": 76,
+      "parking": 35,
+      "tunnel": 15,
+      "trailer": 6,
+      "rail track": 3,
+      "license plate": 2,
+      "rectification border": 2,
+      "train": 2
+    }
+  }
+}

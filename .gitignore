@@ -1,0 +1,22 @@
+# Raw data is not redistributed
+*.tar.gz
+*.tgz
+*.tar
+*.zip
+data/*
+!data/README.md
+
+# Python / environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Agent / editor / OS
+CLAUDE.md
+AGENTS.md
+.claude/
+.vscode/
+.idea/
+.DS_Store

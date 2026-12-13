@@ -1,0 +1,17 @@
+{
+  "pool": "outputs/selections/idd_eligible/selected_candidate_manifest.csv",
+  "pool_sha256": "dd874d6c3d9df4ca99284c2b7fc8c52473113714d0d091248883452ada719c70",
+  "excluded_manifests": [
+    "outputs/selections/idd_inspection/selected_candidate_manifest.csv"
+  ],
+  "excluded_items": 40,
+  "n": 500,
+  "subsample_seed": 18,
+  "per_class_selected": {
+    "bicycle": 42,
+    "motorcycle": 492,
+    "rider": 471,
+    "traffic_light": 27
+  },
+  "note": "class-blind seeded subsample; not QC-approved"
+}

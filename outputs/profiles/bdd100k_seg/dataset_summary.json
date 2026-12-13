@@ -1,0 +1,343 @@
+{
+  "source_id": "bdd100k_seg",
+  "config_file": "bdd100k_segmentation.yaml",
+  "config_hash": "074bd52ba4a615c7",
+  "generated_at_utc": "2026-12-09T06:22:12+00:00",
+  "splits_profiled": [
+    "train"
+  ],
+  "targets": {
+    "traffic_light": 6,
+    "rider": 12,
+    "motorcycle": 17,
+    "bicycle": 18
+  },
+  "presence_rule": "class present if >= 1 mask pixel equals its mapped value; no threshold applied",
+  "ratio_denominator": "total_pixels = width*height (ignore pixels included)",
+  "complete": true,
+  "error_counts_by_code": {},
+  "overall": {
+    "images": 7000,
+    "annotations": 7000,
+    "stem_paired": 7000,
+    "valid_pairs_profiled": 7000,
+    "missing_mask": 0,
+    "missing_image": 0,
+    "invalid_pairs_fatal": 0,
+    "pending": 0,
+    "items_with_warnings": 0,
+    "images_with_class": {
+      "traffic_light": 3293,
+      "rider": 361,
+      "motorcycle": 266,
+      "bicycle": 447
+    },
+    "images_with_any_target": 3543,
+    "cooccurrence": {
+      "traffic_light": {
+        "traffic_light": 3293,
+        "rider": 248,
+        "motorcycle": 143,
+        "bicycle": 323
+      },
+      "rider": {
+        "traffic_light": 248,
+        "rider": 361,
+        "motorcycle": 137,
+        "bicycle": 212
+      },
+      "motorcycle": {
+        "traffic_light": 143,
+        "rider": 137,
+        "motorcycle": 266,
+        "bicycle": 32
+      },
+      "bicycle": {
+        "traffic_light": 323,
+        "rider": 212,
+        "motorcycle": 32,
+        "bicycle": 447
+      }
+    },
+    "combinations": {
+      "(none)": 3457,
+      "traffic_light": 2825,
+      "traffic_light|bicycle": 152,
+      "traffic_light|rider|bicycle": 146,
+      "bicycle": 76,
+      "traffic_light|motorcycle": 62,
+      "motorcycle": 60,
+      "rider|motorcycle": 56,
+      "traffic_light|rider|motorcycle": 56,
+      "rider|bicycle": 41,
+      "traffic_light|rider": 27,
+      "traffic_light|rider|motorcycle|bicycle": 19,
+      "rider": 10,
+      "rider|motorcycle|bicycle": 6,
+      "traffic_light|motorcycle|bicycle": 6,
+      "motorcycle|bicycle": 1
+    },
+    "n_targets_present_hist": {
+      "0": 3457,
+      "1": 2971,
+      "2": 339,
+      "3": 214,
+      "4": 19
+    },
+    "pixel_count_distribution_present": {
+      "traffic_light": {
+        "n": 3293,
+        "min": 6.0,
+        "p5": 57.0,
+        "p25": 298.0,
+        "p50": 1218.0,
+        "p75": 3174.0,
+        "p95": 8161.399999999967,
+        "max": 664591.0,
+        "mean": 3522.506832675372
+      },
+      "rider": {
+        "n": 361,
+        "min": 18.0,
+        "p5": 99.0,
+        "p25": 316.0,
+        "p50": 1011.0,
+        "p75": 3005.0,
+        "p95": 14843.0,
+        "max": 131922.0,
+        "mean": 3687.6260387811635
+      },
+      "motorcycle": {
+        "n": 266,
+        "min": 22.0,
+        "p5": 64.5,
+        "p25": 511.0,
+        "p50": 1468.5,
+        "p75": 4838.75,
+        "p95": 30227.25,
+        "max": 102895.0,
+        "mean": 5841.921052631579
+      },
+      "bicycle": {
+        "n": 447,
+        "min": 2.0,
+        "p5": 84.0,
+        "p25": 526.5,
+        "p50": 1466.0,
+        "p75": 4154.0,
+        "p95": 21631.09999999999,
+        "max": 296129.0,
+        "mean": 7411.37807606264
+      }
+    },
+    "pixel_ratio_distribution_present": {
+      "traffic_light": {
+        "n": 3293,
+        "min": 6.51e-06,
+        "p5": 6.185e-05,
+        "p25": 0.00032335,
+        "p50": 0.00132161,
+        "p75": 0.00344401,
+        "p95": 0.008855685999999963,
+        "max": 0.72112739,
+        "mean": 0.0038221645672638933
+      },
+      "rider": {
+        "n": 361,
+        "min": 1.953e-05,
+        "p5": 0.00010742,
+        "p25": 0.00034288,
+        "p50": 0.00109701,
+        "p75": 0.00326063,
+        "p95": 0.01610569,
+        "max": 0.14314453,
+        "mean": 0.004001330332409972
+      },
+      "motorcycle": {
+        "n": 266,
+        "min": 2.387e-05,
+        "p5": 6.99825e-05,
+        "p25": 0.000554475,
+        "p50": 0.0015934249999999999,
+        "p75": 0.0052503775,
+        "p95": 0.03279867,
+        "max": 0.11164822,
+        "mean": 0.00633888969924812
+      },
+      "bicycle": {
+        "n": 447,
+        "min": 2.17e-06,
+        "p5": 9.114500000000001e-05,
+        "p25": 0.0005712899999999999,
+        "p50": 0.00159071,
+        "p75": 0.00450738,
+        "p95": 0.02347124699999999,
+        "max": 0.32132053,
+        "mean": 0.008041859821029083
+      }
+    }
+  },
+  "by_split": {
+    "train": {
+      "images": 7000,
+      "annotations": 7000,
+      "stem_paired": 7000,
+      "valid_pairs_profiled": 7000,
+      "missing_mask": 0,
+      "missing_image": 0,
+      "invalid_pairs_fatal": 0,
+      "pending": 0,
+      "items_with_warnings": 0,
+      "images_with_class": {
+        "traffic_light": 3293,
+        "rider": 361,
+        "motorcycle": 266,
+        "bicycle": 447
+      },
+      "images_with_any_target": 3543,
+      "cooccurrence": {
+        "traffic_light": {
+          "traffic_light": 3293,
+          "rider": 248,
+          "motorcycle": 143,
+          "bicycle": 323
+        },
+        "rider": {
+          "traffic_light": 248,
+          "rider": 361,
+          "motorcycle": 137,
+          "bicycle": 212
+        },
+        "motorcycle": {
+          "traffic_light": 143,
+          "rider": 137,
+          "motorcycle": 266,
+          "bicycle": 32
+        },
+        "bicycle": {
+          "traffic_light": 323,
+          "rider": 212,
+          "motorcycle": 32,
+          "bicycle": 447
+        }
+      },
+      "combinations": {
+        "(none)": 3457,
+        "traffic_light": 2825,
+        "traffic_light|bicycle": 152,
+        "traffic_light|rider|bicycle": 146,
+        "bicycle": 76,
+        "traffic_light|motorcycle": 62,
+        "motorcycle": 60,
+        "rider|motorcycle": 56,
+        "traffic_light|rider|motorcycle": 56,
+        "rider|bicycle": 41,
+        "traffic_light|rider": 27,
+        "traffic_light|rider|motorcycle|bicycle": 19,
+        "rider": 10,
+        "rider|motorcycle|bicycle": 6,
+        "traffic_light|motorcycle|bicycle": 6,
+        "motorcycle|bicycle": 1
+      },
+      "n_targets_present_hist": {
+        "0": 3457,
+        "1": 2971,
+        "2": 339,
+        "3": 214,
+        "4": 19
+      },
+      "pixel_count_distribution_present": {
+        "traffic_light": {
+          "n": 3293,
+          "min": 6.0,
+          "p5": 57.0,
+          "p25": 298.0,
+          "p50": 1218.0,
+          "p75": 3174.0,
+          "p95": 8161.399999999967,
+          "max": 664591.0,
+          "mean": 3522.506832675372
+        },
+        "rider": {
+          "n": 361,
+          "min": 18.0,
+          "p5": 99.0,
+          "p25": 316.0,
+          "p50": 1011.0,
+          "p75": 3005.0,
+          "p95": 14843.0,
+          "max": 131922.0,
+          "mean": 3687.6260387811635
+        },
+        "motorcycle": {
+          "n": 266,
+          "min": 22.0,
+          "p5": 64.5,
+          "p25": 511.0,
+          "p50": 1468.5,
+          "p75": 4838.75,
+          "p95": 30227.25,
+          "max": 102895.0,
+          "mean": 5841.921052631579
+        },
+        "bicycle": {
+          "n": 447,
+          "min": 2.0,
+          "p5": 84.0,
+          "p25": 526.5,
+          "p50": 1466.0,
+          "p75": 4154.0,
+          "p95": 21631.09999999999,
+          "max": 296129.0,
+          "mean": 7411.37807606264
+        }
+      },
+      "pixel_ratio_distribution_present": {
+        "traffic_light": {
+          "n": 3293,
+          "min": 6.51e-06,
+          "p5": 6.185e-05,
+          "p25": 0.00032335,
+          "p50": 0.00132161,
+          "p75": 0.00344401,
+          "p95": 0.008855685999999963,
+          "max": 0.72112739,
+          "mean": 0.0038221645672638933
+        },
+        "rider": {
+          "n": 361,
+          "min": 1.953e-05,
+          "p5": 0.00010742,
+          "p25": 0.00034288,
+          "p50": 0.00109701,
+          "p75": 0.00326063,
+          "p95": 0.01610569,
+          "max": 0.14314453,
+          "mean": 0.004001330332409972
+        },
+        "motorcycle": {
+          "n": 266,
+          "min": 2.387e-05,
+          "p5": 6.99825e-05,
+          "p25": 0.000554475,
+          "p50": 0.0015934249999999999,
+          "p75": 0.0052503775,
+          "p95": 0.03279867,
+          "max": 0.11164822,
+          "mean": 0.00633888969924812
+        },
+        "bicycle": {
+          "n": 447,
+          "min": 2.17e-06,
+          "p5": 9.114500000000001e-05,
+          "p25": 0.0005712899999999999,
+          "p50": 0.00159071,
+          "p75": 0.00450738,
+          "p95": 0.02347124699999999,
+          "max": 0.32132053,
+          "mean": 0.008041859821029083
+        }
+      }
+    }
+  }
+}

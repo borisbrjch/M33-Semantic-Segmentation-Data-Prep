@@ -1,0 +1,6 @@
+selection_id,source_id,profiling_mode,presence_basis,split,item_id,stem,image_member,annotation_member,matched_classes,selection_seed,selection_match,review_status,qc_approved
+bdd100k_seg:000001,bdd100k_seg,raster_pixel,raster_pixel,train,train/2b50e905-7d6f7ce3,2b50e905-7d6f7ce3,images/train/2b50e905-7d6f7ce3.jpg,labels/train/2b50e905-7d6f7ce3_train_id.png,traffic_light,42,any,unreviewed,false
+bdd100k_seg:000002,bdd100k_seg,raster_pixel,raster_pixel,train,train/32b39457-104be5d4,32b39457-104be5d4,images/train/32b39457-104be5d4.jpg,labels/train/32b39457-104be5d4_train_id.png,traffic_light,42,any,unreviewed,false
+bdd100k_seg:000003,bdd100k_seg,raster_pixel,raster_pixel,train,train/3d2c1ef5-fdc7bea5,3d2c1ef5-fdc7bea5,images/train/3d2c1ef5-fdc7bea5.jpg,labels/train/3d2c1ef5-fdc7bea5_train_id.png,traffic_light;rider,42,any,unreviewed,false
+bdd100k_seg:000004,bdd100k_seg,raster_pixel,raster_pixel,train,train/4e1d5b87-6466028f,4e1d5b87-6466028f,images/train/4e1d5b87-6466028f.jpg,labels/train/4e1d5b87-6466028f_train_id.png,traffic_light;rider,42,any,unreviewed,false
+bdd100k_seg:000005,bdd100k_seg,raster_pixel,raster_pixel,train,train/59a98382-fe44fe6a,59a98382-fe44fe6a,images/train/59a98382-fe44fe6a.jpg,labels/train/59a98382-fe44fe6a_train_id.png,traffic_light;rider,42,any,unreviewed,false

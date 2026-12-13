@@ -1,0 +1,2 @@
+item_id,split,stem,code,severity,detail,object_index,label,annotation_member,image_member
+train/175/793650,train,175/793650,polygon_too_few_points,object_invalid,,46,traffic light,IDD_Segmentation/gtFine/train/175/793650_gtFine_polygons.json,IDD_Segmentation/leftImg8bit/train/175/793650_leftImg8bit.png

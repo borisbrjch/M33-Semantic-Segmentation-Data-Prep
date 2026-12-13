@@ -1,0 +1,17 @@
+{
+  "source_id": "bdd100k_seg",
+  "profiling_mode": "raster_pixel",
+  "presence_basis": "raster_pixel",
+  "split": "train",
+  "classes": [
+    "traffic_light",
+    "rider"
+  ],
+  "match": "any",
+  "seed": 42,
+  "per_class_limit": 3,
+  "total_limit": 5,
+  "eligible_rows_before_sampling": 3406,
+  "selected_unique_samples": 5,
+  "selection_note": "BDD uses raster pixel presence."
+}

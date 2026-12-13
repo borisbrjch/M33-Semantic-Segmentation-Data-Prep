@@ -1,0 +1,19 @@
+{
+  "source_id": "idd_segmentation",
+  "profiling_mode": "polygon_annotation",
+  "presence_basis": "verified_polygon",
+  "split": "train",
+  "classes": [
+    "traffic_light",
+    "rider",
+    "motorcycle",
+    "bicycle"
+  ],
+  "match": "any",
+  "seed": 17,
+  "per_class_limit": null,
+  "total_limit": null,
+  "eligible_rows_before_sampling": 0,
+  "selected_unique_samples": 0,
+  "selection_note": "IDD uses present_verified_only; current train profile has verified=0 for all target polygons."
+}

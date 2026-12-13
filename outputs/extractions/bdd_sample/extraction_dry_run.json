@@ -1,0 +1,19 @@
+{
+  "source_id": "bdd100k_seg",
+  "archive": "<workspace>/archive.zip",
+  "selected_unique_samples": 5,
+  "image_files": 5,
+  "annotation_files": 5,
+  "selected_uncompressed_bytes": 874277,
+  "selected_uncompressed_mib": 0.834,
+  "available_bytes": 24861728768,
+  "available_gib": 23.154,
+  "estimated_remaining_bytes": 24860854491,
+  "estimated_remaining_gib": 23.153,
+  "sufficient": true,
+  "missing_members": [],
+  "unsafe_members": [],
+  "collisions": [],
+  "dry_run": true,
+  "note": "No files were written. Extraction requires explicit --execute and sufficient capacity."
+}
